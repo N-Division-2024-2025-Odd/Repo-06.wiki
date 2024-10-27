@@ -60,3 +60,13 @@ Total |   | 27 | -2 | -14 | 0
 </body>
 </html>
 
+<html>
+<body>
+
+Task 3 : Justification for the scores given
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
