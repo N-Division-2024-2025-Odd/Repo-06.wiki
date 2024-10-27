@@ -70,3 +70,32 @@ Task 3 : Justification for the scores given
 <!--EndFragment-->
 </body>
 </html>
+<html>
+<body>
+
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- | --
+1 | Mechanism | -7 | It is easier to use than datum as it includes lesser mechanism than the datum
+-- |Ease of Use | 16 | It is one of the most easiest design/model to use amongst the others as it has manual mode of placing cloths
+-- |Portability | 12 | It is the most portable design as it does not include more components which makes it easier to carry around
+-- |Cost | 6 | Cost of making this model is comparetively less than the datum as it does not include much components
+-- |Battery Back up | 0 | It is similar to the datum as it is directly connected to power supply
+2 | Mechanism | 7 | It has remote conrol operations and wireless on and off operations which makes its mechanism better than the datum
+-- |Ease of Use | 8 | It is easier to use when compared to datum as it has remote control operations
+-- |Portability | 0 | This design can be considered similar in terms of portability as the datum
+-- |Cost | -6 | It costs more than the datum as it includes complex mechanisms which eventually increases the number of components
+-- |Battery Back up | 5 | It has more efficient battery backup capacity as it is independent of power supply
+3 | Mechanism | 14 | It has better mechanism than the datum as it includes a flat conveyer belt,multiple motors and also has led indications
+-- |Ease of Use | 8 | It can be considered as a more easier if compared to datum as it auto stacks the cloths using conveyer belt
+-- |Portability | -6 | As it includes a flat conveyer belt that makes it difficult to carry around
+-- |Cost | -6 | It can be considered similar to design-2 in terms of cost effectiveness
+-- |Battery Back up | 0 | It is also considered similar to the datum as it is also connected to power supply
+4 | Mechanism | 0 | It has a robotic arm and few sensors which makes the datum as one of the considerable design
+-- |Ease of Use | 0 | It can be considered as an average model as it creates some complication while using it
+-- |Portability | 0 | It cannot be considered as a one of the portable design as it includes more components
+-- |Cost | 0 | As this model has more components comparetively which makes its cost more
+-- |Battery Back up | 0 | It can be considered average in terms of battery backup aas it is directly connected to power supply
+
+<!--EndFragment-->
+</body>
+</html>
