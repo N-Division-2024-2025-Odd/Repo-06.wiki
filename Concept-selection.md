@@ -56,6 +56,16 @@ Score(+) |   | 34 | 20 | 22 | 0
 Score(-) |   | -7 | -6 | -12 | 0
 Total |   | 27 | 14 | 10 | 0
 
+
+![github1](https://github.com/user-attachments/assets/d7ec74b9-3b17-44a4-b272-3b6568f33815)
+
+![github2](https://github.com/user-attachments/assets/6b9feec7-b76d-4b3b-bda0-c1ef2607c600)
+
+![github3](https://github.com/user-attachments/assets/e10bf9d5-69ec-4b0f-9b73-fb33ebada209)
+
+![github4](https://github.com/user-attachments/assets/39b824e9-f60e-44a7-99cc-89e1dd954fc8)
+
+
 <!--EndFragment-->
 </body>
 </html>
