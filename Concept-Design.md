@@ -1,3 +1,27 @@
+<html>
+<body>
+
+TEAM Number - 6
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+
+Activity 1
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
 
 TEAM5 | Functions from User Perspective | Functions from Designer perspective
 -- | -- | --
@@ -21,6 +45,9 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 18 |   | Emergency Alert System
 19 |   |  
 
+<!--EndFragment-->
+</body>
+</html>
 
 <html>
 <body>
@@ -33,9 +60,10 @@ Activity - 3 : Morphological Chart
 </body>
 </html>
 
-![github5](https://github.com/user-attachments/assets/6bf8a574-031b-4191-86d6-7c381766a732)
+![github5](https://github.com/user-attachments/assets/2403a825-8368-45ac-a30c-b634ecd30486)
 
-
+<html>
+<body>
 
   |   | CONCEPT DESIGN
 -- | -- | --
@@ -46,7 +74,14 @@ Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
 4 | Alert of Initiation | LED | Ambient Sensor | Photo Deode | Radar Sensor
 5 | Multi Directional Folding | Sliding | Linkage | Slider Crank | Linkage
 6 | Auto Stacking Machine | Flat Belt conveyor | Modular | Timing | Vacuum
+7 |   |   |   |   |  
 
+<!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
 
 Concept 2 | Concept 3 | Concept 4
 -- | -- | --
@@ -56,7 +91,7 @@ Wooden | Steel | Fiber
 Ambient Sensor | Photo Deode | Radar Sensor
 Linkage | Slider Crank | Linkage
 Modular | Timing | Vacuum
-
+  |   |  
 
 <!--EndFragment-->
 </body>
@@ -73,14 +108,12 @@ Activity 2 - Function Tree (Paste Image Below)
 </body>
 </html>
 
-![1](https://github.com/user-attachments/assets/4401b763-7e9e-4caa-b1b5-81b7d816aa11)
+![github6](https://github.com/user-attachments/assets/f7bdddd4-7543-41fe-b0e6-cfe49f9a1993)
 
 
 
 
 
-
-![1](https://github.com/user-attachments/assets/4401b763-7e9e-4caa-b1b5-81b7d816aa11)
 
 
 
