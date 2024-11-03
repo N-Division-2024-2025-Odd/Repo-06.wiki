@@ -21,10 +21,21 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 18 |   | Emergency Alert System
 19 |   |  
 
-<!--EndFragment-->
-![Alt text](path/to/[Screenshot 2024-10-26 225554](https://github.com/user-attachments/assets/43a77138-0b60-445c-9c5f-223845bea1b4))!
 
-![Alt text](path/to/[Screenshot 2024-10-26 230740](https://github.com/user-attachments/assets/9951a8e4-ce42-47fd-8117-9e3df16bc93d)!
+<html>
+<body>
+
+Activity - 3 : Morphological Chart
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+![github5](https://github.com/user-attachments/assets/6bf8a574-031b-4191-86d6-7c381766a732)
+
+
 
   |   | CONCEPT DESIGN
 -- | -- | --
@@ -46,9 +57,31 @@ Ambient Sensor | Photo Deode | Radar Sensor
 Linkage | Slider Crank | Linkage
 Modular | Timing | Vacuum
 
+
 <!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+
+Activity 2 - Function Tree (Paste Image Below)
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+![1](https://github.com/user-attachments/assets/4401b763-7e9e-4caa-b1b5-81b7d816aa11)
+
+
+
+
+
+
+![1](https://github.com/user-attachments/assets/4401b763-7e9e-4caa-b1b5-81b7d816aa11)
+
 
 
 
