@@ -57,7 +57,7 @@ Score(-) |   | -7 | -6 | -12 | 0
 Total |   | 27 | 14 | 10 | 0
 
 
-![github1](https://github.com/user-attachments/assets/d7ec74b9-3b17-44a4-b272-3b6568f33815)
+![github1](https://github.com/user-attachments/assets/355c1e3e-1f74-4586-a659-7dff98387424)
 
 ![github2](https://github.com/user-attachments/assets/6b9feec7-b76d-4b3b-bda0-c1ef2607c600)
 
