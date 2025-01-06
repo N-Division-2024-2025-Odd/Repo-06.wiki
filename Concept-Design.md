@@ -45,7 +45,7 @@ Activity - 3 : Morphological Chart
 </body>
 </html>
 
-![github5](https://github.com/user-attachments/assets/2403a825-8368-45ac-a30c-b634ecd30486)
+![github5](https://github.com/user-attachments/assets/e36a041f-5133-4d01-8d60-f0c37bbf3fb4)
 
 <html>
 <body>
