@@ -1,5 +1,0 @@
-![WhatsApp Image 2025-01-05 at 23 51 29_09a3441a](https://github.com/user-attachments/assets/b7e163f0-3044-43f2-bb20-861abfa934be)
-![WhatsApp Image 2025-01-05 at 23 51 54_7ad33600](https://github.com/user-attachments/assets/7bee0b0a-1f9c-40ec-ba90-346ad2e4e10a)
-![WhatsApp Image 2025-01-05 at 23 52 06_9a1af8d6](https://github.com/user-attachments/assets/6508c574-3814-4dd8-b922-d17dfad5d7c7)
-![WhatsApp Image 2025-01-05 at 23 52 18_0a514393](https://github.com/user-attachments/assets/aeddceb6-c7e2-4568-ba92-4b38f9aec071)
-![WhatsApp Image 2025-01-05 at 23 52 29_4738d7a0](https://github.com/user-attachments/assets/cb71bf44-f8ff-4a76-b135-91f44bfc9092)
