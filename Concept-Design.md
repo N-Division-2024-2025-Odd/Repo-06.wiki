@@ -16,34 +16,19 @@ Activity 1
 --
 
 
-<!--EndFragment-->
-</body>
-</html>
 
 <html>
 <body>
 
-TEAM5 | Functions from User Perspective | Functions from Designer perspective
+  |   |  
 -- | -- | --
+  
+TEAM6 | Functions from User Perspective | Functions from Designer perspective
 1 | It should fold clothes | It should fold cloth
-2 |   | It should sense cloth
-3 |   | Multi directional folding
-4 |   | Remote control operations
-5 |   | Fabric thickness adjustment
-6 |   | Folding cloths
-7 |   | Tension control
-8 |   | Alert after use
-9 |   | Alignment of fabric
-10 |   | Auto stacking of fabric
-11 |   | Fabric compression
-12 |   | Automatic folding mechanism
-13 |   | Durability and Reliability
-14 |   | Material Compatibility
-15 |   | Storage Compartments
-16 |   | Digital Fabric Counter
-17 |   | Folding Speed Indicator
-18 |   | Emergency Alert System
-19 |   |  
+2 | It should be simple to operate without any technical knowledge | It should sense cloth
+3 |   | Alert before use
+4 |   | Alert after use
+5 |   | Cloths should be autostacked
 
 <!--EndFragment-->
 </body>
