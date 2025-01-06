@@ -12,17 +12,19 @@ What should be the size of the machine? | 1 cubic ft |   |   | ✔️
 What colour would you like to see the machine in? | White |   |   | ✔️
 What mechanism you expect the machine to be work on? | Semi-automatic | ✔️ |   |  
 How much should the machine weigh? | Within 5kgs |   |   | ✔️
-what is your total budget? | Around 3-4k |   |   | ✔️
+what is your total budget? | inexpensive |  ✔️  |   | 
 In what time should the machine complete the work? | Within a minute |   |   | ✔️
 What warranty do you expect? | minimum 2 years |   |   | ✔️
 Is it for commericial purpose or for personal use? | Its for Personal use |   |   | ✔️
-What should be the interface of the machine? | It should be user friendly | ✔️ |   |  
+What  are the other additional qualities you want the machine to possess? |it should user friendly and aesthetically pleasing | ✔️ |   |  
 What indications are you looking for in the machine? | alert after on and off |   | ✔️ |  
 Should the machine be autostacking | Yes |   | ✔️ |  
 What should be the power source of the machine ? | 12V,DC Motor |   |   | ✔️
 What is the maximum number of folds the machine should handle per cycle ? | 3 folds |   |   | ✔️
 What should be the material of the flap? | acrylic |   |   | ✔️
 What type of interface should be used for user control | buttons |   |   | ✔️
+
+
  
 
 <!--EndFragment-->
