@@ -31,7 +31,7 @@ What kind of visual style would you prefer for the machine | aesthetically pleas
 </body>
 </html>
 
-1. OBJECTIVE: The objective of the fabric folding machine is to create a semi-automatic device that is user-friendly, inexpensive, and aesthetically pleasing.
+1.OBJECTIVE: The objective of the fabric folding machine is to create a semi-automatic device that is user-friendly, inexpensive, and aesthetically pleasing.
 
 2.OBJECTIVE & CONSTRAINT: The objective of the fabric folding machine should be to create a semi-automatic device that is user-friendly. The constraints for the fabric folding machine are: it should have a volume of 1 cubic foot, be white in color, weigh no more than 5 kg, be capable of folding a cloth within one minute, come with a minimum warranty period of 2 years, and be designed for personal use. The interface for user control should be app-controlled via phone, the material of the flap should be acrylic, the machine should handle 3 folds per cycle, and the power source should be 12v DC.
 
