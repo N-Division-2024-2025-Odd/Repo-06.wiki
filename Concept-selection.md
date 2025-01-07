@@ -51,9 +51,9 @@ Mechanism | 7 | + | + | + | Datum
 Ease of use | 7 | + | + | + | Datum
 Aesthetic | 5 | + | - | - | Datum
 Cost | 6 | + | - | - | Datum
-Score(+) |   | 34 | 20 | 22 | 0
-Score(-) |   | -7 | -6 | -12 | 0
-Total |   | 27 | 14 | 10 | 0
+Score(+) |   | 25 | 14 | 14 | 0
+Score(-) |   | 0 | -11 | -11 | 0
+Total |   | 25 | 3 | 3 | 0
 
 
 ![github1](https://github.com/user-attachments/assets/355c1e3e-1f74-4586-a659-7dff98387424)
