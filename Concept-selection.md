@@ -47,10 +47,10 @@ Cost | 6
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
-Mechanism | 7 | - | + | ++ | Datum
-Ease of use | 8 | ++ | + | + | Datum
-Aesthetic | 6 | ++ | 0 | - | Datum
-Cost | 5 | + | - | - | Datum
+Mechanism | 7 | + | + | + | Datum
+Ease of use | 7 | + | + | + | Datum
+Aesthetic | 5 | + | - | - | Datum
+Cost | 6 | + | - | - | Datum
 Score(+) |   | 34 | 20 | 22 | 0
 Score(-) |   | -7 | -6 | -12 | 0
 Total |   | 27 | 14 | 10 | 0
@@ -83,22 +83,22 @@ Task 3 : Justification for the scores given
 
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
-1 | Mechanism | -7 | It is easier to use than datum as it includes lesser mechanism than the datum
---|Ease of Use | 16 | It is one of the most easiest design/model to use amongst the others as it has manual mode of placing cloths
---|Aesthetic | 12 | It is the most portable design as it does not include more components which makes it easier to carry around
---|Cost | 6 | Cost of making this model is comparetively less than the datum as it does not include more complex components
-2 | Mechanism | 7 | It has remote conrol operations and wireless on and off operations which makes its mechanism better than the datum
---|Ease of Use | 8 | It is easier to use when compared to datum as it has remote control operations
---|Aesthetic | 0 | This design can be considered similar in terms of portability as the datum
+1 | Mechanism | 7 | It's mechanism can be considered better than the datum as it is semi-automatic
+--|Ease of Use | 7 | It is one of the most easiest model to use amongst the others as it has manual mode of placing cloths and it also auto stacks cloth
+--|Aesthetic | 0 | it is aesthetic as the datum 
+--|Cost | 6 | Cost of making this model is comparatively less than the datum as it does not include more complex components
+2 | Mechanism | 7 | It has remote control operations and wireless on and off operations which makes its mechanism better than the datum
+--|Ease of Use | 7 | It is easier to use when compared to datum as it has remote control operations
+--|Aesthetic | -5 | This design is not as aesthetic as the datum
 --|Cost | -6 | It costs more than the datum as it includes complex mechanisms which eventually increases the number of components
-3 | Mechanism | 14 | It has better mechanism than the datum as it includes a flat conveyer belt, multiple motors and also has led indications
---|Ease of Use | 8 | It can be considered as a more easier if compared to datum as it auto stacks the cloths using conveyer belt
---|Aesthetic | -7 | As it includes a flat conveyer belt that makes it difficult to carry around
+3 | Mechanism | 7 | It has better mechanism than the datum as it includes a flat conveyer belt, multiple motors and also has led indications
+--|Ease of Use | 7 | It can be considered easier if compared to datum as it auto stacks the cloths using conveyer belt
+--|Aesthetic | -5 | It is not as aesthetic as the datum 
 --|Cost | -6 | It can be considered similar to design-2 in terms of cost effectiveness
-4 | Mechanism | 0 | It has two robotic arms and few sensors which makes the datum as one of the considerable design
+4 | Mechanism | 0 | It has two robotic arms and few sensors which makes the datum a automated model.
 --|Ease of Use | 0 | It can be considered as an average model as it creates some complication while using it
---|Aesthetic | 0 | It cannot be considered as one of the portable design as it includes more components
---|Cost | 0 | As this model has more components comparetively which makes it more costlier
+--|Aesthetic | 0 | It is the most aesthetic model
+--|Cost | 0 | As this model has more components comparatively which makes it costlier
 
 
 <!--EndFragment-->
