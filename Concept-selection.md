@@ -24,9 +24,9 @@ Task 1- Assign weights to the objectives
 Objectives | Weights
 -- | --
 Mechanism | 7
-Ease of use | 8
-Aesthetic | 6
-Cost | 5
+Ease of use | 7
+Aesthetic | 5
+Cost | 6
 
 
 <!--EndFragment-->
