@@ -2,33 +2,168 @@ MOTOR SIZING CALCULATIONS
 
 
 CALCULATIONS OF RACK AND PINION MECHANISM OF 2 DC MOTORS
+Dimensions of acrylic sliding panel l=15cm b=14cm thickness=3mm
+mass=volume*density 
+density =1.18g/cm^3
+volume =15*14*0.3=63cm^3
+mass=vol*density=63*1.18=0.07434kg
 
 
 
-![WhatsApp Image 2025-01-20 at 20 07 00_7f4ed9ec](https://github.com/user-attachments/assets/f4c68686-d67a-43fe-b3c7-c9f85140729f)
+DIMENSIONS OF RACK AND PINION 
+D=4.2CM THICKNESS=1CM VOL=PI*(2.1)^2*1=13.85cm^3
+
+density=1.18g/cm^3
+mass of pinion=vol*density=13.8581.18=0.01634kg
+
+dimensions of rack 
+l=16cm   b=1.8cm thickness=1cm   vol=16*1.8*1=28.8cm^3
+
+density=1.18g/cm^3
+mass of rack=vol*density=0.03402kg
+
+total mass=74.34+16.34+34.02=0.1247kg
+
+vertical force 
+f=m*g
+9.8*0.1247
+=1.22206N
+
+Torque calculation
+T=F*r
+1.22206*2.1
+2.566326
+
+horizontal force
+
+F=mu*W
+0.6*1.22206
+=0.733236
+
+LOAD TORQUE CALCULATION
+
+T=FD/2new
+=0.733236*0.042/2*0.9
+=0.0171
+
+LOAD TORQUE TOTAL
+T=0.234+0.00975+0.00638+0.00391=0.2540Nm
+
+FOS=1.5
+
+T=0.25407*1.5=0.3811Nm
+1Nm=10.1971621kgcm
+t=0.3811*10.197=3.89kgcm
+3.89=4
+rpm=30
+
+CALCULATING MASS OF COMPONENTS
+
+
+MASS=VOLUME*DENSITY
+ACRYLIC FLAP=300mm*150mm*3mm
+V=0.3m*0.15m*0.003m=0.000135m^3
+
+
+mass=0.000135*1180=0.1593kg
 
 
 
-
-![WhatsApp Image 2025-01-20 at 20 07 00_7692c355](https://github.com/user-attachments/assets/d9254868-5fde-4585-a1be-8fe0f4885e47)
-
+LINKAGE1=130mm*50mm*2mm
 
 
-CALCULATIONS OF LINKAGE MECHANISM OF 3 DC MOTORS 
+volume=0.13m*0.05*0.002=0.000013m^3
 
 
-
-![WhatsApp Image 2025-01-20 at 20 08 47_4f6df04b](https://github.com/user-attachments/assets/a656997e-90f2-4264-8c73-4325da55885f)
-
+mass=0.000013*180=0.01534kg
 
 
-![WhatsApp Image 2025-01-20 at 20 08 47_fa495f80](https://github.com/user-attachments/assets/0aa94d58-7207-4be8-ad7b-cc9193aae813)
+LINKAGE2=105mm*50mm*2mm
 
 
-
-![WhatsApp Image 2025-01-20 at 20 11 26_2ddb4baf](https://github.com/user-attachments/assets/3f61c214-5856-4e80-ac46-bceb0bea027b)
-
+volume=0.105m*0.05m*0.002m=0.0000105m^3
 
 
+mass=0.0000105*1180=0.01239kg
 
-![WhatsApp Image 2025-01-20 at 20 11 31_72a66cb7](https://github.com/user-attachments/assets/8cdfbf0c-d5cb-4642-9eb4-e36725b81307)
+
+L-CLAMP=20mm*20mm*12.7mm
+
+
+steal density=7850kg/m^3
+
+
+V=0.02m*0.02m*0.0127m=0.00000508m^3
+
+
+mass=0.0000008*7850=0.03986kg
+
+
+TOTAL MASS=0.1593+0.01534+0.01239+0.03986
+
+
+=0.22689kg
+
+
+TORQUE 
+F=mg
+FLAP=F=0.1593*9.81=1.561N
+
+
+LINKAGE1=F=0.01534*9.81=0.1505N
+
+
+LINKAGE2=F=0.1239*9.81=0.1215N
+
+
+L-CLAMP=F=0.03986*9.81=0.391N
+
+
+T=F*r
+
+F=T=1.561*0.15=0.234Nm
+
+
+F=T=0.1505*0.065=0.00978Nm
+
+
+F=T=0.1215*0.025=0.00638Nm
+
+
+F=T=0.391*0.01=0.0039Nm 
+        
+
+density=1.18g/cm^3
+
+
+L-CLAMP DENSITY=7850AKG/M^3
+
+CALCULATION
+
+
+ACRYLIC FLAP=150MM*150MM*3MM
+
+
+V=0.0000675M^3
+
+
+M=0.000675*1180=0.07965kg
+
+LINKAGE1=130MM*50MM*2MM
+
+
+v=0.000013m^3
+
+
+m=0.0000105*1180=0.01239kg
+
+L-CLAMP=20MM*20MM*12.7MM
+
+
+V=0.02M*0.02M0.0127M=0.00000508M^3
+
+
+M=0.00000508*7850=0.03986kg
+
+
+total=0.14724kg
