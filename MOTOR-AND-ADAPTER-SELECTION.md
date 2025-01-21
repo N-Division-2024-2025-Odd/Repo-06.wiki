@@ -13,7 +13,7 @@ mass=volume*density
 density =1.18g/cm^3
 
 
-volume =15*14*0.3=63cm^3
+volume =15* 14*0.3=63cm^3
 
 
 mass=vol*density=63*1.18=0.07434kg
