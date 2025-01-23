@@ -21,10 +21,14 @@ mass=vol*density=63*1.18=0.07434kg
 
 
 DIMENSIONS OF RACK AND PINION 
-D=4.2CM THICKNESS=1CM VOL=PI*(2.1)^2*1=13.85cm^3
+D=4.2CM THICKNESS=1CM 
+
+
+VOL=PI*(2.1)^2*1=13.85cm^3
 
 density=1.18g/cm^3
 mass of pinion=vol*density=13.8581.18=0.01634kg
+
 
 dimensions of rack 
 l=16cm   b=1.8cm thickness=1cm   vol=16*1.8*1=28.8cm^3
@@ -39,12 +43,16 @@ f=m*g
 9.8*0.1247
 =1.22206N
 
+
 Torque calculation
+
+
 T=F*r
 1.22206*2.1
 2.566326
 
 horizontal force
+
 
 F=mu*W
 0.6*1.22206
@@ -52,11 +60,14 @@ F=mu*W
 
 LOAD TORQUE CALCULATION
 
+
 T=FD/2new
 =0.733236*0.042/2*0.9
 =0.0171
 
 LOAD TORQUE TOTAL
+
+
 T=0.234+0.00975+0.00638+0.00391=0.2540Nm
 
 FOS=1.5
@@ -71,6 +82,8 @@ CALCULATING MASS OF COMPONENTS
 
 
 MASS=VOLUME*DENSITY
+
+
 ACRYLIC FLAP=300mm*150mm*3mm
 V=0.3m*0.15m*0.003m=0.000135m^3
 
@@ -116,6 +129,8 @@ TOTAL MASS=0.1593+0.01534+0.01239+0.03986
 
 
 TORQUE 
+
+
 F=mg
 FLAP=F=0.1593*9.81=1.561N
 
@@ -147,6 +162,8 @@ density=1.18g/cm^3
 
 
 L-CLAMP DENSITY=7850AKG/m^3
+
+
 
 CALCULATION
 
