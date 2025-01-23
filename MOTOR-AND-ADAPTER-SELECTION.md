@@ -177,3 +177,19 @@ M=0.00000508*7850=0.03986kg
 
 
 total=0.14724kg
+
+
+
+
+
+**ADAPTER SELECTION ** FOR 60RPM MOTOR
+
+POWER = TORQUE * ANGULAR VELOCITY
+
+ANGULAR VELOCITY = 2 * PI * RPM / 60 = 2 * PI * 60 / 60 = 6.28 RAD/S
+
+POWER = 3.694 * 6.28 = 23.198W
+
+Current (A) = Power (W) / Voltage (V) = 23.198 / 12 = 1.933 A
+
+Therefore, you need a 12V power adapter capable of supplying at least 1.933A
