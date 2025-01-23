@@ -24,7 +24,7 @@ DIMENSIONS OF RACK AND PINION
 D=4.2CM THICKNESS=1CM 
 
 
-VOL=PI*(2.1)^2*1=13.85cm^3
+VOL=pi*(2.1)^2*1=13.85cm^3
 
 density=1.18g/cm^3
 mass of pinion=vol*density=13.8581.18=0.01634kg
