@@ -7,7 +7,7 @@ CALCULATIONS OF RACK AND PINION MECHANISM OF 2 DC MOTORS
 Dimensions of acrylic sliding panel l=15cm b=14cm thickness=3mm
 
 
-mass=volume*density 
+mass=volume*  density 
 
 
 density =1.18g/cm^3
