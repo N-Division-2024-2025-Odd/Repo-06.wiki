@@ -193,3 +193,18 @@ POWER = 3.694 * 6.28 = 23.198W
 Current (A) = Power (W) / Voltage (V) = 23.198 / 12 = 1.933 A
 
 Therefore, you need a 12V power adapter capable of supplying at least 1.933A
+
+
+
+
+**ADAPTER SELECTION ** FOR 30RPM MOTOR
+
+POWER = TORQUE * ANGULAR VELOCITY
+
+ANGULAR VELOCITY = 2 * PI * RPM / 60 = 2 * PI * 30 / 60 = 3.14 RAD/S
+
+POWER = 4 * 3.14 = 12.56W
+
+Current (A) = Power (W) / Voltage (V) = 12.56 / 12 = 1.0466 A
+
+Therefore, you need a 12V power adapter capable of supplying at least 1.0466A
