@@ -4,81 +4,124 @@ MOTOR SIZING CALCULATIONS
 CALCULATIONS OF RACK AND PINION MECHANISM OF 2 DC MOTORS
 
 
-Dimensions of acrylic sliding panel l=15cm b=14cm thickness=3mm
 
 
-mass=volume * density 
+Dimensions of acrylic sliding panel 
+
+l = 15cm b = 14cm thickness = 3mm
 
 
-density =1.18g/cm^3
+mass = volume * density 
 
 
-volume =15 * 14 * 0.3 = 63cm^3
+density = 1.18g/cm^3
 
 
-mass=vol * density=63 * 1.18=0.07434kg
+volume = 15 * 14 * 0.3 
+volume = 63cm^3
+
+
+mass = vol * density 
+mass = 63 * 1.18 
+mass = 0.07434kg
 
 
 
-DIMENSIONS OF RACK AND PINION 
+DIMENSIONS OF PINION
+
 D=4.2CM THICKNESS=1CM 
 
 
-VOL=pi * (2.1)^2 * 1=13.85 cm^3
+VOL = pi * (2.1)^2 * 1 = 13.85 cm^3
 
-density=1.18g/cm^3
-mass of pinion=vol*density=13.8581.18=0.01634kg
+density = 1.18g/cm^3
+
+mass of pinion = vol * density
+
+mass of pinion = 13.858 * 1.18 
+
+mass of pinion = 0.01634kg
 
 
 dimensions of rack 
-l=16cm   b=1.8cm thickness=1cm   vol=16*1.8*1=28.8cm^3
 
-density=1.18g/cm^3
-mass of rack=vol*density=0.03402kg
+l=16cm   b=1.8cm thickness=1cm   
 
-total mass=74.34+16.34+34.02=0.1247kg
+vol = 16 * 1.8 * 1 
+
+vol = 28.8cm^3
+
+density = 1.18g/cm^3
+
+mass of rack = vol * density 
+
+mass of rack = 0.03402kg
+
+total mass = 74.34 + 16.34 + 34.02
+
+total mass = 0.1247kg
 
 vertical force 
-f=m*g
-9.8*0.1247
-=1.22206N
+
+f = m * g
+
+f = 9.8 * 0.1247
+
+f = 1.22206N
 
 
 Torque calculation
 
 
-T=F*r
-1.22206*2.1
-2.566326
+T = F * r
+
+T = 1.22206 * 2.1
+
+T = 2.566326
 
 horizontal force
 
 
-F=mu*W
-0.6*1.22206
-=0.733236
+F = μ*W
 
-LOAD TORQUE CALCULATION
+F = 0.6*1.22206
 
+F = 0.733236
 
-T=FD/2new
-=0.733236*0.042/2*0.9
-=0.0171
-
-LOAD TORQUE TOTAL
+**LOAD TORQUE CALCULATION**
 
 
-T=0.234+0.00975+0.00638+0.00391=0.2540Nm
+T = F * D / 2 * μ
+
+T = 0.733236 * 0.042 / 2 * 0.9
+T = 0.0171
+
+**LOAD TORQUE TOTAL**
+
+
+T = 0.234 + 0.00975 + 0.00638 + 0.00391 
+
+T = 0.2540Nm
 
 FOS=1.5
 
-T=0.25407*1.5=0.3811Nm
-1Nm=10.1971621kgcm
-t=0.3811*10.197=3.89kgcm
-3.89=4
+T = 0.25407 * 1.5 
+
+T = 0.3811Nm
+
+1Nm = 10.1971621kgcm
+
+t = 0.3811 * 10.197
+
+t = 3.89kgcm
+
+3.89 ≈ 4
+
 rpm=30
 
 CALCULATING MASS OF COMPONENTS
+
+Dimensions of acrylic flap 
 
 
 MASS=VOLUME*DENSITY
@@ -119,13 +162,14 @@ steal density=7850kg/m^3
 V=0.02m*0.02m*0.0127m=0.00000508m^3
 
 
-mass=0.0000008*7850=0.03986kg
+mass = 0.0000008 * 7850 
+mass = 0.03986kg
 
 
-TOTAL MASS=0.1593+0.01534+0.01239+0.03986
+TOTAL MASS = 0.1593 + 0.01534 + 0.01239 + 0.03986
 
 
-=0.22689kg
+TOTAL MASS = 0.22689kg
 
 
 TORQUE 
@@ -176,24 +220,36 @@ V=0.0000675m^3
 
 M=0.000675*1180=0.07965kg
 
-LINKAGE1=130*50mm*2mm
+
+LINKAGE1 = 130 * 50mm * 2mm
 
 
-v=0.000013m^3
+v = 0.000013m^3
 
 
-m=0.0000105*1180=0.01239kg
+m = 0.0000105 * 1180
 
-L-CLAMP=20mm*20mm*12.7mm
+m = 0.01239kg
+
+L-CLAMP = 20mm * 20mm * 12.7mm
 
 
-V=0.02m*0.02m0.0127m=0.00000508m^3
+V = 0.02m * 0.02m * 0.0127m 
 
 
-M=0.00000508*7850=0.03986kg
+V = 0.00000508m^3
+
+
+M = 0.00000508 * 7850 
+
+M = 0.03986kg
 
 
 total=0.14724kg
+
+|------------------------------------------------------------------------------------------------------------------------------------------------|
+
+**ADAPTER SELECTION CALCULATIONS**
 
 
 |------------------------------------------------------------------------------------------------------------------------------------------------|
