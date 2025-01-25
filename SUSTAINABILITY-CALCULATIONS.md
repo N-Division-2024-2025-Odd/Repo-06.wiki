@@ -1,24 +1,13 @@
 CALCULATIONS
 
-
-![WhatsApp Image 2025-01-21 at 13 20 07_ae209088](https://github.com/user-attachments/assets/06eea60b-a4af-453f-b187-12204453927f)
-
-
-
-
-![WhatsApp Image 2025-01-21 at 13 20 06_00546cab](https://github.com/user-attachments/assets/b1141bc8-cb22-461e-ac1a-727a822e460d)
+|--|--|--|
 
 
 
 
 
-ALTERNATE MATERIALS|REDUCTION IF ALTERNATE MATERIAL IS USED
---|--
-CORK|-67.8%|
-FIBRE REINFORECED PLASTIC|42.8%|
-FIBRE REINFORECED PLASTIC|74.3%|
-CHASS|50%|
-NUT AND BOLT|74.2%|
+
+
 
 
 
