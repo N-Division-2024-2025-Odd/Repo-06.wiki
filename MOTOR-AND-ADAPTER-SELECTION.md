@@ -115,9 +115,7 @@ CALCULATION OF RPM OF 2 DC MOTORS FOR LINKAGE MECHANISM
 
 mass = vol *  density
 
-ACRYLIC FLAP 
-
-( 300mm * 150mm * 3mm)
+Dimensions of ACRYLIC FLAP ( 300mm * 150mm * 3mm)
 
 Vol = 0.3m * 0.15m * 0.003m
 
@@ -131,50 +129,42 @@ mass=0.000135 * 1180
 
 
 
-LINKAGE1 
-
-(130mm * 50mm * 2mm)
+Dimensions of LINKAGE1 (130mm * 50mm * 2mm)
 
 
 vol = 0.13m * 0.05 * 0.002
-
-
-=0.000013m³
+vol = 0.000013m³
 
 mass = vol *  density
 
-mass=0.000013 * 180 
+mass = 0.000013 * 180 
 
-=0.01534kg
+mass = 0.01534kg
 
 
-LINKAGE2
-
-(105mm * 50mm * 2mm)
+Dimensions of LINKAGE2 (105mm * 50mm * 2mm)
 
 
 volume = 0.105m * 0.05m * 0.002m
 
-=0.0000105m³
+vol = 0.0000105m³
 
 mass = vol *  density
 
-mass=0.0000105*1180
+mass = 0.0000105*1180
 
-=0.01239kg
+mass = 0.01239kg
 
 
-L-CLAMP 
-
-(20mm * 20mm * 12.7mm)
+Dimensions of L-CLAMP (20mm * 20mm * 12.7mm)
 
 
 steal density=7850kg/m³
 
 
-Vol=0.02m * 0.02m * 0.0127m
+Vol = 0.02m * 0.02m * 0.0127m
 
-=0.00000508m³
+vol = 0.00000508m³
 
 mass = vol *  density
 
@@ -187,9 +177,6 @@ TOTAL MASS = 0.1593 + 0.01534 + 0.01239 + 0.03986
 
 
 TOTAL MASS = 0.22689kg
-
-
-TORQUE 
 
 
 F=m * g
@@ -279,13 +266,11 @@ T = 0.3811 * 10.19
 
 therefore rpm = 30 
  
- 
+ ------------------------------------------------------------------------------------------------------------------------
 
 CALCULATION OF RPM OF 1 DC MOTOR OF BACK FLAP FOR LINKAGE MECHANISM 
 
-ACRYLIC FLAP
-
-(150mm * 150mm * 3mm)
+Dimensions of ACRYLIC FLAP (150mm * 150mm * 3mm)
 
 Vol = 0.0000675m³
 
@@ -293,12 +278,10 @@ mass = vol *  density
 
 mass = 0.000675 * 1180
 
-=0.07965kg
+mass=0.07965kg
 
 
-LINKAGE1
-
-( 130 * 50mm * 2mm)
+Dimensions of LINKAGE1 (130 * 50mm * 2mm)
 
 vol = 0.000013m³
 
@@ -308,9 +291,7 @@ m = 0.000013 * 1180
 
 m = 0.01534kg
 
-LINKAGE2 
-
-(105mm * 50mm * 2mm)
+Dimensions of LINKAGE2 (105mm * 50mm * 2mm)
 
 vol = 0.13m * 0.05 * 0.002
 
@@ -320,9 +301,7 @@ mass = 0.0000105 * 1180
 
 mass = 0.01239kg
 
-L-CLAMP 
-
-(20mm * 20mm * 12.7mm)
+Dimensions of L-CLAMP (20mm * 20mm * 12.7mm)
 
 Vol = 0.02m * 0.02m * 0.0127m 
 
@@ -338,8 +317,6 @@ mass = 0.03986kg
 TOTAL MASS = 0.1593 + 0.01534 + 0.01239 + 0.03986
 
 TOTAL MASS = 0.22689kg
-
-TORQUE
 
 F=m * g
 
