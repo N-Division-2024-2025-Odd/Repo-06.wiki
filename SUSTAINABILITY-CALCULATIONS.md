@@ -771,7 +771,7 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Comsumables | Length   (mm) | Width   (mm) | Thickness      (mm) | Volume   (m^3) | Mass   (kg) | qty | Volume    (m^3) | Mass   (kg) | Unit    Embodied energy   MJ/m^3 | Total    Embodied   Energy   MJ
+Comsumables | Length   (mm) | Width   (mm) | Thickness      (mm) | Volume   (m^3) | Mass   (kg) | qty | Volume    (m^3) | Mass   (kg) | Unit    Embodied energy   MJ/Kg | Total    Embodied   Energy   MJ
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Foam   sheet | 400 | 400 | 8 | 0.00128 | 0.064 | 1 | 0.00128 | 0.064 | 85 | 0.1088
   | 60 | 60 | 8 | 0.0000288 | 0.00144 | 2 | 0.0001 | 0.002 | 85 | 0.0085
