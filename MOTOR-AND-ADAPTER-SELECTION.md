@@ -1,8 +1,7 @@
-MOTOR SIZING CALCULATIONS
+**MOTOR SIZING CALCULATIONS**
 
 
-CALCULATIONS OF RACK AND PINION MECHANISM OF 2 DC MOTORS
-
+Calculation of rpm of 2 dc motors for rack and pinion mechanism
 
 
 
@@ -18,11 +17,14 @@ density = 1.18g/cm^3
 
 
 volume = 15 * 14 * 0.3 
+
 volume = 63cm^3
 
 
-mass = vol * density 
-mass = 63 * 1.18 
+mass = vol * density
+ 
+mass = 63 * 1.18
+ 
 mass = 0.07434kg
 
 
@@ -45,7 +47,7 @@ mass of pinion = 0.01634kg
 
 dimensions of rack 
 
-l=16cm   b=1.8cm thickness=1cm   
+l = 16cm   b = 1.8cm thickness = 1cm   
 
 vol = 16 * 1.8 * 1 
 
@@ -82,21 +84,23 @@ T = 2.566326
 horizontal force
 
 
-F = μ*W
+F = μ * W
 
-F = 0.6*1.22206
+F = 0.6 * 1.22206
 
 F = 0.733236
 
-**LOAD TORQUE CALCULATION**
+LOAD TORQUE CALCULATION 
 
 
 T = F * D / 2 * μ
 
 T = 0.733236 * 0.042 / 2 * 0.9
+
 T = 0.0171
 
-**LOAD TORQUE TOTAL**
+
+LOAD TORQUE TOTAL
 
 
 T = 0.234 + 0.00975 + 0.00638 + 0.00391 
@@ -127,7 +131,8 @@ Dimensions of acrylic flap
 MASS=VOLUME*DENSITY
 
 
-ACRYLIC FLAP=300mm*150mm*3mm
+ACRYLIC FLAP = 300mm * 150mm * 3mm
+
 V=0.3m*0.15m*0.003m=0.000135m^3
 
 
