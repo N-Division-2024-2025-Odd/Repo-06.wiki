@@ -110,35 +110,10 @@ therefore, we use 2 dc motors of 60 rpm each for the sliding mechanism of rack a
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-LOAD TORQUE TOTAL
-
-
-T = 0.234 + 0.00975 + 0.00638 + 0.00391 
-
-T = 0.2540Nm
-
-FOS=1.5
-
-T = 0.25407 * 1.5 
-
-T = 0.3811Nm
-
-1Nm = 10.1971621kgcm
-
-t = 0.3811 * 10.197
-
-t = 3.89kgcm
-
-3.89 ≈ 4
-
-rpm=30
-
 CALCULATING MASS OF COMPONENTS
 
 
-
 mass = vol *  density
-
 
 ACRYLIC FLAP 
 
