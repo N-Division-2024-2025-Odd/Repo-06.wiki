@@ -110,6 +110,7 @@ As the rated torque at 12 volt is 2.56671 the rated rpm is 60
 
 therefore, we use 2 dc motors of 60 rpm each for the sliding mechanism of rack and pinion 
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 LOAD TORQUE TOTAL
 
