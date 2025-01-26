@@ -1,7 +1,8 @@
 **MOTOR SIZING CALCULATIONS**
 
+-------------------------------------------------------------------------------------------------------------------------------------------------
 
-Calculation of rpm of 2 dc motors for rack and pinion mechanism
+**Calculation of rpm of 2 dc motors for rack and pinion mechanism**
 
 
 
@@ -13,12 +14,12 @@ l = 15cm b = 14cm thickness = 3mm
 mass = volume * density 
 
 
-density = 1.18g/cm^3
+density = 1.18g/cm³
 
 
 volume = 15 * 14 * 0.3 
 
-volume = 63cm^3
+volume = 63cm³
 
 
 mass = vol * density
@@ -31,12 +32,12 @@ mass = 0.07434kg
 
 DIMENSIONS OF PINION
 
-D=4.2CM THICKNESS=1CM 
+D = 4.2CM THICKNESS = 1CM 
 
 
-VOL = pi * (2.1)^2 * 1 = 13.85 cm^3
+VOL = pi * (2.1)^2 * 1 = 13.85 cm³
 
-density = 1.18g/cm^3
+density = 1.18g/cm³
 
 mass of pinion = vol * density
 
@@ -51,9 +52,9 @@ l = 16cm   b = 1.8cm thickness = 1cm
 
 vol = 16 * 1.8 * 1 
 
-vol = 28.8cm^3
+vol = 28.8cm³
 
-density = 1.18g/cm^3
+density = 1.18g/cm³
 
 mass of rack = vol * density 
 
@@ -65,7 +66,7 @@ total mass = 0.1247kg
 
 vertical force 
 
-f = m * g
+f = m * g = W
 
 f = 9.8 * 0.1247
 
@@ -81,7 +82,8 @@ T = 1.22206 * 2.1
 
 T = 2.566326
 
-horizontal force
+
+HORIZONTAL FORCE
 
 
 F = μ * W
@@ -93,11 +95,20 @@ F = 0.733236
 LOAD TORQUE CALCULATION 
 
 
-T = F * D / 2 * μ
+T = F * D / 2 * η
 
 T = 0.733236 * 0.042 / 2 * 0.9
 
 T = 0.0171
+
+FOS = Tmax/ Tload = 2.566326/0.0171 = 150.1
+
+
+Rated torque = 2.56671
+
+As the rated torque at 12 volt is 2.56671 the rated rpm is 60
+
+therefore, we use 2 dc motors of 60 rpm each for the sliding mechanism of rack and pinion 
 
 
 LOAD TORQUE TOTAL
