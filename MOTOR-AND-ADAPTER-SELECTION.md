@@ -110,7 +110,7 @@ therefore, we use 2 dc motors of 60 rpm each for the sliding mechanism of rack a
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-CALCULATING MASS OF COMPONENTS
+CALCULATION OF RPM OF 2 DC MOTORS FOR LINKAGE MECHANISM
 
 
 mass = vol *  density
@@ -281,8 +281,7 @@ therefore rpm = 30
  
  
 
-
-CALCULATION OF BACK FLAP 
+CALCULATION OF RPM OF 1 DC MOTOR OF BACK FLAP FOR LINKAGE MECHANISM 
 
 ACRYLIC FLAP
 
