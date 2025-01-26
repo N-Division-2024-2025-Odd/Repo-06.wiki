@@ -135,49 +135,76 @@ rpm=30
 
 CALCULATING MASS OF COMPONENTS
 
-Dimensions of acrylic flap 
 
 
-MASS=VOLUME*DENSITY
+mass = vol *  density
 
 
-ACRYLIC FLAP = 300mm * 150mm * 3mm
+ACRYLIC FLAP 
 
-V=0.3m*0.15m*0.003m=0.000135m^3
+( 300mm * 150mm * 3mm)
 
+Vol = 0.3m * 0.15m * 0.003m
 
-mass=0.000135*1180=0.1593kg
+=0.000135m³
 
+mass = vol *  density
 
+mass=0.000135 * 1180
 
-LINKAGE1=130mm*50mm*2mm
-
-
-volume=0.13m*0.05*0.002=0.000013m^3
-
-
-mass=0.000013*180=0.01534kg
+=0.1593kg
 
 
-LINKAGE2=105mm*50mm*2mm
+
+LINKAGE1 
+
+(130mm * 50mm * 2mm)
 
 
-volume=0.105m*0.05m*0.002m=0.0000105m^3
+vol = 0.13m * 0.05 * 0.002
 
 
-mass=0.0000105*1180=0.01239kg
+=0.000013m³
+
+mass = vol *  density
+
+mass=0.000013 * 180 
+
+=0.01534kg
 
 
-L-CLAMP=20mm*20mm*12.7mm
+LINKAGE2
+
+(105mm * 50mm * 2mm)
 
 
-steal density=7850kg/m^3
+volume = 0.105m * 0.05m * 0.002m
+
+=0.0000105m³
+
+mass = vol *  density
+
+mass=0.0000105*1180
+
+=0.01239kg
 
 
-V=0.02m*0.02m*0.0127m=0.00000508m^3
+L-CLAMP 
+
+(20mm * 20mm * 12.7mm)
 
 
-mass = 0.0000008 * 7850 
+steal density=7850kg/m³
+
+
+Vol=0.02m * 0.02m * 0.0127m
+
+=0.00000508m³
+
+mass = vol *  density
+
+mass = 0.0000008 * 7850
+ 
 mass = 0.03986kg
 
 
@@ -190,74 +217,148 @@ TOTAL MASS = 0.22689kg
 TORQUE 
 
 
-F=mg
-FLAP=F=0.1593*9.81=1.561N
+F=m * g
+
+FLAP
+
+F=0.1593 * 9.81
+
+=1.561N
 
 
-LINKAGE1=F=0.01534*9.81=0.1505N
+LINKAGE1
+
+F=0.01534 * 9.81
+
+=0.1505N
 
 
-LINKAGE2=F=0.1239*9.81=0.1215N
+LINKAGE2
+
+F=0.1239 * 9.81
+
+=0.1215N
 
 
-L-CLAMP=F=0.03986*9.81=0.391N
+L-CLAMP
+
+F=0.03986 * 9.81
+
+=0.391N
 
 
-T=F*r
+T = F * r
 
-F=T=1.561*0.15=0.234Nm
+flap
 
+T=1.561 * 0.154
 
-F=T=0.1505*0.065=0.00978Nm
-
-
-F=T=0.1215*0.025=0.00638Nm
+=0.234Nm
 
 
-F=T=0.391*0.01=0.0039Nm 
+linkage1
+
+T = F * r
+
+T=0.1505*0.065
+
+=0.00978Nm
+
+
+Linkage2
+
+T = F * r
+
+T = 0.1215 * 0.0525
+
+=0.00638Nm
+
+
+L-clamp 
+
+T=0.391 * 0.01
+
+=0.00391Nm 
         
 
-density=1.18g/cm^3
+TOTAL TORQUE
+
+TOTAL = 0.234 + 0.00978 + 0.00638 + 0.00391
+
+=0.25407Nm
 
 
-L-CLAMP DENSITY=7850AKG/m^3
+FOS = 1.5
+
+T = 0.25407 * 1.5
+
+=0.3811Nm
+
+1Nm = 10.19 kg * cm
+
+T = 0.3811 * 10.19
+
+=3.89kg * cm
+
+3.89 = 4
+
+therefore rpm = 30 
+
+ 
 
 
+CALCULATION OF BACK FLAP 
 
-CALCULATION
+ACRYLIC FLAP
 
+(150mm * 150mm * 3mm)
 
-ACRYLIC FLAP=150mm*150mm*3mm
+Vol = 0.0000675m³
 
+mass = vol *  density
 
-V=0.0000675m^3
+mass = 0.000675 * 1180
 
-
-M=0.000675*1180=0.07965kg
-
-
-LINKAGE1 = 130 * 50mm * 2mm
-
-
-v = 0.000013m^3
+=0.07965kg
 
 
-m = 0.0000105 * 1180
+LINKAGE1
 
-m = 0.01239kg
+( 130 * 50mm * 2mm)
 
-L-CLAMP = 20mm * 20mm * 12.7mm
+vol = 0.000013m³
 
+mass = vol *  density
 
-V = 0.02m * 0.02m * 0.0127m 
+m = 0.000013 * 1180
 
+m = 0.01534kg
 
-V = 0.00000508m^3
+LINKAGE2 
 
+(105mm * 50mm * 2mm)
 
-M = 0.00000508 * 7850 
+vol = 0.13m * 0.05 * 0.002
 
-M = 0.03986kg
+vol = 0.0000105m³
+
+mass = 0.0000105 * 1180 
+
+mass = 0.01239kg
+
+L-CLAMP 
+
+(20mm * 20mm * 12.7mm)
+
+Vol = 0.02m * 0.02m * 0.0127m 
+
+Vol = 0.00000508m³
+
+mass = vol *  density
+
+mass = 0.00000508 * 7850
+ 
+mass = 0.03986kg
 
 
 total=0.14724kg
