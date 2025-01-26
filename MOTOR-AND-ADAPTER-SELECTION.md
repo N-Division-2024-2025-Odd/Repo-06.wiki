@@ -46,7 +46,7 @@ mass of pinion = 13.858 * 1.18
 mass of pinion = 0.01634kg
 
 
-dimensions of rack 
+DIMENSIONS OF RACK
 
 l = 16cm   b = 1.8cm thickness = 1cm   
 
@@ -71,9 +71,7 @@ f = m * g = W
 f = 9.8 * 0.1247
 
 f = 1.22206N
-
-
-Torque calculation
+TORQUE CALCULATION
 
 
 T = F * r
