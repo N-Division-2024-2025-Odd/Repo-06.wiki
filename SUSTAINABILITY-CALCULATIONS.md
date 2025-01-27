@@ -771,13 +771,13 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Comsumables | Length   (mm) | Width   (mm) | Thickness      (mm) | Volume   (m^3) | Mass   (kg) | qty | Volume    (m^3) | Mass   (kg) | Unit    Embodied energy   MJ/Kg | Total    Embodied   Energy   MJ
+Comsumables | Length   (mm) | Width   (mm) | Thickness      (mm) | Volume   (m^3) | Mass   (kg) | qty | Total Volume (m^3) | Total Mass (kg) | Unit    Embodied energy   MJ/Kg | Total    Embodied   Energy   MJ
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Foam   sheet | 400 | 400 | 8 | 0.00128 | 0.064 | 1 | 0.00128 | 0.064 | 85 | 0.1088
   | 60 | 60 | 8 | 0.0000288 | 0.00144 | 2 | 0.0001 | 0.002 | 85 | 0.0085
   | 130 | 60 | 8 | 0.0000624 | 0.00312 | 2 | 0.0001 | 0.0062 | 85 | 0.0085
-L-clamp | 20 | 20 | 12.7 | 5.08×10^-7 | 0.039624 | 18 | 0.000 | 0.71223 | 234.8 | 21.3552
-c-clamp | 50 | 50 | 12.7 | 0.00003175 | 0.24765 | 2 | 0.0000635 | 0.4953 | 234.8 | 14.859
+L-clamp | 20 | 20 | 12.7 | 0.00005068 | 0.398 | 18 | 0.00091224 | 7.164| 25 | 0.02281
+c-clamp | 50 | 50 | 12.7 | 0.00003175 | 0.249 | 2 | 0.0000635 | 0.4953 | 25 | 0.00159
 Acrylic   sheet | 30 | 200 | 6 | 0.00036 | 0.4248 | 2 | 0.00072 | 0.8496 | 117 | 0.08424
   | 200 | 150 | 6 | 0.00018 | 0.212 | 1 | 0.00018 | 0.2124 | 117 | 0.0216
   | 150 | 140 | 3 | 0.000063 | 0.07434 | 2 | 0.0000126 | 0.14868 | 117 | 0.00147
