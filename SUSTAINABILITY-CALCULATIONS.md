@@ -802,19 +802,78 @@ Nut & Bolt | Diameter      (mm) | Length     (mm) | Volume   (m^3) | Mass   �
 </body>
 
 </html>
-	
-Length (L) = 20mm = 0.02m
 
-Width (W) = 20mm = 0.02m
+Foam board
 
-Thickness (T) = 12.7mm = 0.0127m
+Foam board unit embodied energy = 85 MJ/Kg
 
-Density of steel (ρ) = 7850kg/m^3
+Foam board total embodied energy = 0.002072 MJ
 
- 
-Unit Embodied Energy = 234.8MJ/kg
+Cork board unit embodied energy = 1.4 MJ/kg
 
-Quantity = 18
+Cork board total embodied energy = 0.002072 MJ
+
+Percentage reduction in total embodied energy = 98.35%
+
+L-Clamp
+
+Steel L clamp unit embodied energy = 25 
+
+Steel L-clamp total embodied energy=0.02281
+
+FRP L-clamp unit embodied energy = 15 MJ/kg
+
+FRP L-clamp total embodied energy = 0.013686 MJ
+
+Percentage reduction in total embodied energy = 40%
+
+C-Clamp
+
+Steel C clamp unit embodied energy = 25 MJ/Kg
+
+Steel C-clamp total embodied energy= 0.00159 MJ
+
+FRP C-clamp unit embodied energy = 15 MJ/kg
+
+FRP C-clamp total embodied energy = 0.000954 MJ
+
+Percentage reduction in total embodied energy = 40% 
+
+Acrylic sheet:
+
+Acrylic sheet unit embodied energy = 117 MJ/Kg
+
+Acrylic sheet total embodied energy = 0.15731 MJ
+
+Glass sheet unit embodied energy = 90 MJ/kg
+
+Glass sheet total embodied energy = 0.12096 MJ
+
+Percentage reduction in total embodied energy = 23.1%
+
+
+Screw:
+
+Steel screw unit embodied energy = 25 MJ/Kg
+
+Steel screw total embodied energy= 0.000313101 MJ
+
+FRP screw unit embodied energy = 15 MJ/kg
+
+FRP screw total embodied energy = 0.0001878 MJ
+
+Percentage reduction in total embodied energy = 40%
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -822,19 +881,16 @@ Quantity = 18
 
 Justification for the material used:
 
+Foam sheet: Foam sheets are ideal for the base as they are lightweight, ensuring the machine's stability and durability.
 
-Acrylic sheet
+Acrylic sheet: Acrylic sheets are durable, lightweight, and have high transparency, making them ideal for flaps as they ensure visibility, strength, and resistance to wear in the fabric folding machine.
+
+nuts and bolts: Steel screws are strong, durable, and resistant to corrosion, ensuring secure and long-lasting assembly of components in the fabric folding machine.
+
+L-clamps: Steel L-clamps offer high strength and durability, ensuring secure support and alignment of structural components in the fabric folding machine.
+
+C-clamps: Steel L-clamps offer high strength and durability, ensuring secure support and alignment of structural components in the fabric folding machine.
 
 
 
-Lower Embodied Energy: Acrylic sheet has a lower embodied energy compared to materials like glass or metal. The manufacturing process of acrylic sheets requires less energy, resulting in a reduced environmental impact.
-
-Energy-Efficient Production: The production of acrylic sheet involves less energy-intensive processes compared to alternatives. This lower energy requirement contributes to a reduced carbon footprint during manufacturing.
-
-Recyclability: Acrylic sheet is recyclable, allowing for the reuse of materials and reducing the need for energy-intensive production from raw resources. Proper recycling practices can further decrease the overall embodied energy associated with acrylic sheet usage.
-
-Lightweight Construction: Acrylic sheet is lightweight, which leads to lower transportation energy costs. Its reduced weight translates to improved energy efficiency during transportation, contributing to lower carbon emissions.
-
-Long Lifespan: Acrylic sheet has a long lifespan and retains its physical properties over time. Its durability and resistance to degradation minimize the need for frequent replacements, resulting in lower embodied energy associated with maintenance and replacement activities.
-
-On using the alternate material, the embodied energy reduced by 34%
+On using the alternate material, the embodied energy reduced by 48.29 %
